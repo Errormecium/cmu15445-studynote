@@ -1,0 +1,59 @@
+site_name: CMU 15-445 笔记
+site_description: Carnegie Mellon University 15-445/645 Database Systems 课程中文整理
+
+# 部署到 GitHub Pages 后，建议改成你的实际地址：
+# site_url: https://<用户名>.github.io/<仓库名>/
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+
+nav:
+  - 首页: index.md
+  - 第 5 讲 日志结构存储:
+      - lec05/index.md
+      - 5.1 Introduction: lec05/01-introduction.md
+      - 5.2 Buffer Pool Optimizations: lec05/02-buffer-pool-optimizations.md
+      - 5.3 Database Storage: lec05/03-database-storage.md
+      - 5.4 Tuple-Oriented Storage: lec05/04-tuple-oriented-storage.md
+      - 5.5 Index-Oriented Storage: lec05/05-index-oriented-storage.md
+      - 5.6 Log-Structure Storage: lec05/06-log-structured-storage.md
+      - 5.7 Conclusion: lec05/07-conclusion.md
+      - 5.8 Others: lec05/08-others.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
