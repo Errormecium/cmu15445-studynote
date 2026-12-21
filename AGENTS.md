@@ -22,4 +22,4 @@
 - 图片复制到 `docs/lec05/image/P05_第5讲_日志结构存储_ZH/`（48 个文件，正文引用 47 张）；md 内相对路径仍为 `image/P05_第5讲_日志结构存储_ZH/...`。
 - 验证：`mkdocs build --strict` 退出码 0（Material 9.8.3），构建出 8 页，47 个 img src 均存在；逐段正文与原稿一致。
 - 初始提交 `b6648cf`。
-- 已推送 GitHub；Actions 里 build 成功、deploy 失败（Pages 未启用），待用户在仓库 Settings → Pages → Source 选 GitHub Actions，再重跑 Deploy MkDocs site 工作流。
+- 已上线 `https://errormecium.github.io/cmu15445-studynote/`（2026-12-21 Actions run 50836549851 成功）；线上核对：10 个页面全部 200、47 张图片全部 200、首页 15 个站内链接全部 200、搜索索引正常、sitemap 地址正确。
