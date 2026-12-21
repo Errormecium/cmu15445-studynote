@@ -8,6 +8,7 @@
 
 - 独立 git 仓库，根目录 `D:\ame\study_else\cmu15445\website`，主分支 `main`。
 - GitHub 仓库 `https://github.com/Errormecium/cmu15445-studynote`（公开）；站点地址 `https://errormecium.github.io/cmu15445-studynote/`（已写入 `mkdocs.yml` 的 `site_url`）。
+- 本机 git 全局 `https.proxy=https://192.168.226.1` 不可达，`git push` 会卡住/连接重置；本仓库已在 `.git/config` 用 local 配置把 `http.proxy`、`https.proxy` 覆盖为 `http://127.0.0.1:7890`（本机 mihomo 代理，与系统代理同端口）。
 - 站点用 MkDocs Material，配置 `mkdocs.yml`；`docs/` 放正文与图片，`site/` 是构建产物（已 gitignore）。
 - 本地构建：`pip install -r requirements.txt` 后 `mkdocs build --strict`；CI 用 `.github/workflows/deploy.yml`（push main → build → GitHub Pages）。
 - GitHub Pages 免费账号只支持公开仓库；私有仓库要用 Pages 需 GitHub Pro/Team/Enterprise（付费）。
