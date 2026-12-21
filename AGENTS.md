@@ -13,6 +13,7 @@
 - 本地构建：`pip install -r requirements.txt` 后 `mkdocs build --strict`；CI 用 `.github/workflows/deploy.yml`（push main → build → GitHub Pages）。
 - GitHub Pages 免费账号只支持公开仓库；私有仓库要用 Pages 需 GitHub Pro/Team/Enterprise（付费）。
 - 后续新讲：按 `##` 拆页，图片放 `docs/lec0N/image/`，`mkdocs.yml` 的 nav 加一组，`docs/index.md` 加链接。
+- 个人批注统一写成 `??? note "个人批注"`（内容缩进 4 空格，默认折叠；`???+` 默认展开），`mkdocs.yml` 已启用 `pymdownx.details`；已把正文 9 处 `>` 批注转成该写法，索引页版权说明保留引用块。
 - 原课程官网 `https://15445.courses.cs.cmu.edu/`；公开前需核对课程使用许可。
 
 ## website :: 站点搭建：第5讲 MkDocs（2026-12-21）
