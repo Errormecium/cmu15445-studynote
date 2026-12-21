@@ -1,8 +1,7 @@
 site_name: CMU 15-445 笔记
 site_description: Carnegie Mellon University 15-445/645 Database Systems 课程中文整理
 
-# 部署到 GitHub Pages 后，建议改成你的实际地址：
-# site_url: https://<用户名>.github.io/<仓库名>/
+site_url: https://errormecium.github.io/cmu15445-studynote/
 
 theme:
   name: material
